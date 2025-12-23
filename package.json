@@ -1,0 +1,17 @@
+{
+  "name": "camel-up-calculator",
+  "version": "1.0.0",
+  "description": "Probability calculator for Camel Up board game",
+  "main": "src/engine/index.js",
+  "scripts": {
+    "test": "node src/engine/example.js"
+  },
+  "keywords": [
+    "camel-up",
+    "board-game",
+    "probability",
+    "calculator"
+  ],
+  "author": "James",
+  "license": "MIT"
+}
